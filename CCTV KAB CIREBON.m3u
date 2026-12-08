@@ -170,3 +170,48 @@ https://cctv.cirebonkota.go.id/hls/simpang-pulasaren/index.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Cirebon",SIMPANG KRUCUK
 https://cctv.cirebonkota.go.id/hls/simpang-krucuk/index.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PEREMPATAN CIPORANG
+https://cctv.kuningankab.go.id/stream/perempatan-pasar-darurat/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PEREMPATAN PASAR DARURAT
+https://cctv.kuningankab.go.id/stream/perempatan-pasar-darurat/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",CITAMBA SILIWANGI
+https://cctv.kuningankab.go.id/stream/citamba-siliwangi/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PERTIGAAN CIRENDANG
+https://cctv.kuningankab.go.id/stream/pertigaan-cirendang/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",KRAMATMULYA KUNINGAN
+https://cctv.kuningankab.go.id/stream/kramatmulya-kuningan/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",GERBANG KIC
+https://cctv.kuningankab.go.id/stream/gerbang-kic/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",LAMPU MERAH CIJOHO
+https://cctv.kuningankab.go.id/stream/lpr-cijoho/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",TAMAN KOTA DALAM
+https://cctv.kuningankab.go.id/stream/taman-kota/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",BAWAH PJO TAMAN KOTA
+https://cctv.kuningankab.go.id/stream/bawah-pjo/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",TAMAN KOTA SYIARUL ISLAM
+https://cctv.kuningankab.go.id/stream/arah-alun-syiarul-islam/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",ALUN ALUN LURAGUNG
+https://cctv.kuningankab.go.id/stream/alun-alun-luragung/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",POS CILIMUS
+https://cctv.kuningankab.go.id/stream/pos-cilimus/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PEREMPATAN BOJONG
+https://cctv.kuningankab.go.id/stream/perempat-bojong/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PEREMPATAN TIMBANG
+https://cctv.kuningankab.go.id/stream/perempat-timbang/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",BUNDARAN CIJOHO
+https://cctv.kuningankab.go.id/stream/bunderan-cijoho/playlist.m3u8
