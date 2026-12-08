@@ -172,7 +172,7 @@ https://cctv.cirebonkota.go.id/hls/simpang-pulasaren/index.m3u8
 https://cctv.cirebonkota.go.id/hls/simpang-krucuk/index.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Kuningan",PEREMPATAN CIPORANG
-https://cctv.kuningankab.go.id/stream/perempatan-pasar-darurat/playlist.m3u8
+https://cctv.kuningankab.go.id/stream/perempatan-ciporang/playlist.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Kuningan",PEREMPATAN PASAR DARURAT
 https://cctv.kuningankab.go.id/stream/perempatan-pasar-darurat/playlist.m3u8
