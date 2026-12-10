@@ -215,3 +215,140 @@ https://cctv.kuningankab.go.id/stream/perempat-timbang/playlist.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Kuningan",BUNDARAN CIJOHO
 https://cctv.kuningankab.go.id/stream/bunderan-cijoho/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 ALUN ALUN BANCEUY
+https://pelindung.bandung.go.id:3443/video/DAHUA/DepanTo.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 ASIA AFRIKA 
+https://pelindung.bandung.go.id:3443/video/DAHUA/DepanTop.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 BATAS KOTA CIBEUREM
+https://pelindung.bandung.go.id:3443/video/DAHUA/cibeurem.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 BORMA CIKUTRA
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/CIK.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 BORMA CIKUTRA
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/CIKUT.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 BRAGA
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/braga.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",03 BRAGA
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/bragaaa.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",BUAH BATU DEPAN GRIYA 02
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Buahgriya.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",ARAH MARGACINTA
+https://pelindung.bandung.go.id:3443/video/DAHUA/BUB.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 BURANGRANG BPI
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/burangrangbpi.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 BURANGRANG BPI
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/burangrangbpi.m3u8
+
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CIATEUL
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIAT.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CIATEUL
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIA.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CIBADUYUT DEKAT TPS
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Cibatps.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CIBADUYUT DEKAT TPS
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Cibaytps.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CICABE
+https://pelindung.bandung.go.id:3443/video/DAHUA/CICA.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CICABE
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIC.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CICADAS CIKUTRA
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/cicadasstyusup.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CICADAS CIKUTRA
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/cicadasstyusupp.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CICADAS GATEWAY
+https://pelindung.bandung.go.id:3443/video/DAHUA/CICAB.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CICADAS GATEWAY
+https://pelindung.bandung.go.id:3443/video/DAHUA/CICAB.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CICENDO KB KAWUNG
+https://pelindung.bandung.go.id:3443/video/DAHUA/Cicendo.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CICENDO KB KAWUNG
+https://pelindung.bandung.go.id:3443/video/DAHUA/Cicend.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",03 CICENDO KB KAWUNG
+https://pelindung.bandung.go.id:3443/video/DAHUA/Cicen.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CIHAMPELAS
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIHA.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CIHAMPELAS
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIH.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",CIHAMPELAS GANDOK
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/CihampelasGand.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",CIJERAH PAL TILU
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/paltiluu.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CIKUTRA TMP
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Ciktm.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CIKUTRA TMP
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Ciktmp.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CIMINDI JEMBATAN
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIMINDI.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CIMINDI JEMBATAN
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIMIND.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",03 CIMINDI JEMBATAN
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIMIN.m3u8
+
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CIMINDI KHARISMA
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIMI.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CIMINDI KHARISMA
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIM.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",CIMINDI SUKARAJA
+https://pelindung.bandung.go.id:3443/video/DAHUA/CIMD.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 CIPAGANTI NYLAND
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Cipany.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 CIPAGANTI NYLAND
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Cipanyl.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",DALAM KAUM PEDESTRIAN
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Dalkaum.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",DEPAN PENDOPO
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Deppendo.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 DEPAN RSUD UJUNG BERUNG
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/rsud.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 DEPAN RSUD UJUNG BERUNG
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/rsudd.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",DEPAN TERMINAL CICAHEUM
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/terminalcicaheum.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 DIPATIUKUR SEKELOA
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Dipaunp.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 DIPATIUKUR SEKELOA
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/Dipaunpad.m3u8
