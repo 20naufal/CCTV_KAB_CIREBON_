@@ -599,8 +599,65 @@ https://pelindung.bandung.go.id:3443/video/DAHUA/Sukajadi.m3u8
 #EXTINF:-1 group-title="CCTV Kota Bandung",02 SUKAJADI SETIABUDI
 https://pelindung.bandung.go.id:3443/video/DAHUA/Sukaja.m3u8
 
-#EXTINF:-1 group-title="CCTV Kota Bandung",
+#EXTINF:-1 group-title="CCTV Kota Bandung",SURAPATI CORE
+https://pelindung.bandung.go.id:3443/video/DAHUA/SURA.m3u8
 
+#EXTINF:-1 group-title="CCTV Kota Bandung",TAMAN SARI
+https://pelindung.bandung.go.id:3443/video/DAHUA/Tamansri.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 TEGALLEGA
+https://pelindung.bandung.go.id:3443/video/DAHUA/TEGALEGA.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 TEGALLEGA
+https://pelindung.bandung.go.id:3443/video/DAHUA/TEGA.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 TERMINAL DAGO
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/IrHJuandaTerminaldago.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 TERMINAL DAGO
+https://pelindung.bandung.go.id:3443/video/HIKSVISION/IrHJuandaTerminaldagodua.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",SP BATUNUNGGAL
+https://pelindung.bandung.go.id:3443/video/DISHUB/spbatununggal.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",SP LEDENG
+https://pelindung.bandung.go.id:3443/video/DAHUA/poled.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",SP CIBEUREUM
+https://pelindung.bandung.go.id:3443/video/DAHUA/polberem.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",SP CIHAMPELAS 
+https://pelindung.bandung.go.id:3443/video/DISHUB/spcihampelas.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",SP PASIR KALIKI
+https://pelindung.bandung.go.id:3443/video/DISHUB/sppasirkalikii.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",SP PASIR KALIKI BARU
+https://pelindung.bandung.go.id:3443/video/DISHUB/sppasirkaliki.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 TAMAN ALUN ALUN BANDUNG
+https://pelindung.bandung.go.id:3443/video/DPKP3/tmalun2bdg2.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 TAMAN ALUN ALUN BANDUNG 
+https://pelindung.bandung.go.id:3443/video/DPKP3/tmalun2bdg3.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 TAMAN ALUN ALUN CICENDO 
+https://pelindung.bandung.go.id:3443/video/DPKP3/alunaluncicendosatu.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 TAMAN ALUN ALUN CICENDO
+https://pelindung.bandung.go.id:3443/video/DPKP3/alunaluncicendodua.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",03 TAMAN ALUN ALUN CICENDO 
+https://pelindung.bandung.go.id:3443/video/DPKP3/alunaluncicendoempat.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",04 TAMAN ALUN ALUN CICENDO
+https://pelindung.bandung.go.id:3443/video/DPKP3/alunaluncicendolima.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",05 TAMAN ALUN ALUN CICENDO
+https://pelindung.bandung.go.id:3443/video/DPKP3/alunaluncicendogenep.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Bandung",06 TAMAN ALUN ALUN CICENDO 
+https://pelindung.bandung.go.id:3443/video/DPKP3/alunaluncicendodelapan.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Bandung",
 
