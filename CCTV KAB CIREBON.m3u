@@ -659,17 +659,17 @@ https://pelindung.bandung.go.id:3443/video/DPKP3/alunaluncicendogenep.m3u8
 #EXTINF:-1 group-title="CCTV Kota Bandung",06 TAMAN ALUN ALUN CICENDO 
 https://pelindung.bandung.go.id:3443/video/DPKP3/alunaluncicendodelapan.m3u8
 
-#EXTINF:-1 group-title="CCTV Kota Bandung",
+#EXTINF:-1 group-title="CCTV Kota Bandung",BATAS KOTA
+https://pelindung.bandung.go.id:3443/video/DAHUA/BatasKo.m3u8
 
+#EXTINF:-1 group-title="CCTV Kota Bandung",01 KATAMSO
+https://pelindung.bandung.go.id:3443/video/DAHUA/Katamsok.m3u8
 
-#EXTINF:-1 group-title="CCTV Kota Bandung",
+#EXTINF:-1 group-title="CCTV Kota Bandung",02 KATAMSO
+https://pelindung.bandung.go.id:3443/video/DAHUA/Katamsoke.m3u8
 
-
-#EXTINF:-1 group-title="CCTV Kota Bandung",
-
-
-#EXTINF:-1 group-title="CCTV Kota Bandung",
-
+#EXTINF:-1 group-title="CCTV Kota Bandung",KEBON KOPI
+https://pelindung.bandung.go.id:3443/video/DAHUA/KEBO.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Bandung",
 
