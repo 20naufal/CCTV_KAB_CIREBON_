@@ -174,6 +174,57 @@ https://cctv.cirebonkota.go.id/hls/simpang-krucuk/index.m3u8
 #EXTINF:-1 group-title="CCTV Kota Kuningan",PEREMPATAN CIPORANG
 https://cctv.kuningankab.go.id/stream/perempatan-ciporang/playlist.m3u8
 
+#EXTINF:-1 group-title="CCTV Kota Kuningan",TUGU SAJATI
+https://cctv.kuningankab.go.id/stream/tugu-sajati-1/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",LAMPU MERAH TUGU SEJATI BARAT
+https://cctv.kuningankab.go.id/stream/lpr-tugu-sejati-barat/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",LAMPU MERAH TUGU SEJATI UTARA
+https://cctv.kuningankab.go.id/stream/lpr-tugu-sejati-utara/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",LAMPU MERAH TUGU SEJATI TIMUR
+https://cctv.kuningankab.go.id/stream/lpr-tugu-sejati-timur/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",TUGU IKAN
+https://cctv.kuningankab.go.id/stream/tugu-ikan-1/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PERTIGAAN SUKAMULYA
+https://cctv.kuningankab.go.id/stream/pertigaan-sukamulya/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PEMDA UTARA
+https://cctv.kuningankab.go.id/stream/pemda-utara/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",DEPAN PENDOPO
+https://cctv.kuningankab.go.id/stream/depan-pendopo/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",OLECED
+https://cctv.kuningankab.go.id/stream/oleced/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",KADUGEDE
+https://cctv.kuningankab.go.id/stream/kadugede/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",KORIDOR SILIWANGI UTARA
+https://cctv.kuningankab.go.id/stream/koridor-siliwangi-utara/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",JL LINGKAR TIMUR PADAMENAK
+https://cctv.kuningankab.go.id/stream/jl-lkr-timur-sp-4-padamenak-1/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",JL LINGKAR TIMUR CARACAS
+https://cctv.kuningankab.go.id/stream/jl-lkr-timur-sp-4-caracas/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",JL LINGKAR TIMUR CARACAS 1
+https://cctv.kuningankab.go.id/stream/jl-lkr-timur-sp-4-caracas-1/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",JL LINGKAR CIKUBANGSARI 1
+https://cctv.kuningankab.go.id/stream/lkr-sp-4-cikubangsari/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",JL LINGKAR CIKUBANGSARI 2
+https://cctv.kuningankab.go.id/stream/lkr-sp-4-cikubangsari-2/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",LAMPU MERAH BANDORASA SANGKANHURIP
+https://cctv.kuningankab.go.id/stream/lpr-bandorsa-sangkanhurip/playlist.m3u8
+
 #EXTINF:-1 group-title="CCTV Kota Kuningan",PEREMPATAN PASAR DARURAT
 https://cctv.kuningankab.go.id/stream/perempatan-pasar-darurat/playlist.m3u8
 
@@ -197,6 +248,18 @@ https://cctv.kuningankab.go.id/stream/taman-kota/playlist.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Kuningan",BAWAH PJO TAMAN KOTA
 https://cctv.kuningankab.go.id/stream/bawah-pjo/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",JPO SI ARAH TAMAN KOTA
+https://cctv.kuningankab.go.id/stream/jpo-si-arah-tamkot/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",JPO TAMAN KOTA ARAH SI
+https://cctv.kuningankab.go.id/stream/jpo-tamkot-arah-si/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",TANGGA SI ARAH JPO
+https://cctv.kuningankab.go.id/stream/tangga-si-arah-jpo/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PUSPA SILIWANGI ARAH TIMUR
+https://cctv.kuningankab.go.id/stream/puspa-siliwangi/playlist.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Kuningan",TAMAN KOTA SYIARUL ISLAM
 https://cctv.kuningankab.go.id/stream/arah-alun-syiarul-islam/playlist.m3u8
