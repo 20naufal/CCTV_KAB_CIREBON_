@@ -258,8 +258,11 @@ https://cctv.kuningankab.go.id/stream/jpo-tamkot-arah-si/playlist.m3u8
 #EXTINF:-1 group-title="CCTV Kota Kuningan",TANGGA SI ARAH JPO
 https://cctv.kuningankab.go.id/stream/tangga-si-arah-jpo/playlist.m3u8
 
-#EXTINF:-1 group-title="CCTV Kota Kuningan",PUSPA SILIWANGI ARAH TIMUR
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PUSPA SILIWANGI
 https://cctv.kuningankab.go.id/stream/puspa-siliwangi/playlist.m3u8
+
+#EXTINF:-1 group-title="CCTV Kota Kuningan",PUSPA SILIWANGI ARAH TIMUR
+https://cctv.kuningankab.go.id/stream/puspa-siliwangi-arah-timur/playlist.m3u8
 
 #EXTINF:-1 group-title="CCTV Kota Kuningan",TAMAN KOTA SYIARUL ISLAM
 https://cctv.kuningankab.go.id/stream/arah-alun-syiarul-islam/playlist.m3u8
